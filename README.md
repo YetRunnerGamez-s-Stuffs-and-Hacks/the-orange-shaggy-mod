@@ -1,4 +1,4 @@
-# Friday Night Funkin' - The Shaggy Mod
+# Friday Night Funkin' - The Orange Shaggy Mod
 Mod for Friday Night Funkin' that adds custom weeks, game mechanics and an RPG side-quest.
 
 Built on top of Psych Engine - https://github.com/ShadowMario/FNF-PsychEngine
